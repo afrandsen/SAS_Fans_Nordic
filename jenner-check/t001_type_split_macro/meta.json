@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_type_split_macro",
+  "source_file": "Editor_temadannelse_og_hurtig_import_af_temafiler/Eksempel_med_ekstra_tip.sas",
+  "source_blob_sha": "9d797fedbd9e34b6698a12ade35583616825c119",
+  "source_commit": "f02c64d90a335ba2adb2925ba7f34fa4607ba44d",
+  "notes": "Byte-identical copy of the upstream script; the only addition is the options obs=100 autoexec. Splits sashelp.cars into one dataset per vehicle type via a macro loop."
+}
